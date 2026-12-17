@@ -12,7 +12,7 @@ runs:
   using: composite
   steps:
     - name: Setup shellcheck
-      run: ${{ github.action_path }}/src/setup_shellcheck.sh
+      run: ${{ github.action_path }}/src/setup-shellcheck.sh
       shell: sh
       env:
         SHELLCHECK_VERSION: ${{ inputs.shellcheck-version }}

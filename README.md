@@ -24,8 +24,8 @@ jobs:
         uses: craigsloggett/lint-shell@v1
 ```
 
-### Inputs
+## Inputs
 
-| Input                | Required? | Default  | Description                       |
-| -------------------- | --------- | -------- | --------------------------------- |
-| `shellcheck-version` | `false`   | `0.11.0` | The version of shellcheck to use. |
+| Input                | Required | Default  | Description                       |
+| -------------------- | -------- | -------- | --------------------------------- |
+| `shellcheck-version` | No       | `0.11.0` | The version of shellcheck to use. |
